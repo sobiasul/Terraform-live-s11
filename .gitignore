@@ -1,0 +1,24 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+
+# Variable files with secrets
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# SSH keys
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
